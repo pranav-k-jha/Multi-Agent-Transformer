@@ -1,1 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
+
+# Logs
+*.log
+
+# TensorBoard
+runs/
+events.out.tfevents.*
+
+# Generated experiment results
+mat/scripts/results/
+
+# Generated model checkpoints
+*.pt
+*.pth
+
+# Keep the environment specification
+# requirements-mat5080.txt is intentionally tracked
+
+# Keep the final replication checkpoint
+!results/mujoco/HalfCheetah-v2/reproduction5080/transformer_2499.pt
+!results/mujoco/HalfCheetah-v2/reproduction5080_dec/transformer_2499.pt
