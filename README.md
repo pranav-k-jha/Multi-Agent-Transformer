@@ -1,3 +1,17 @@
+# MAT – HalfCheetah Replication Study
+
+This repository is a fork of the original Multi-Agent Transformer (MAT) repository.
+
+The replication study was carried out as part of the Foundations of Multiagent Systems course at Western University. The project compares MAT and MAT-Dec on the HalfCheetah-v2 environment using an NVIDIA RTX 5080 GPU.
+
+The experimental settings, software configuration, training instructions and results are available in [REPLICATION.md](REPLICATION.md).
+
+---
+
+## Original Repository Documentation
+
+The following documentation is from the original MAT repository.
+
 # Multi-Agent Transformer
 
 This is the **official implementation** of MAT. MAT is a novel neural network based on the encoder-decoder architecture that implements a multi-agent learning process through sequence models, aiming to build the bridge between MARL and SM so that the modeling power of modern sequence models, the Transformer, can be unleashed for MARL. 
